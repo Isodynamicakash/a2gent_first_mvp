@@ -1,0 +1,11 @@
+aiohttp
+beautifulsoup4
+pydantic
+python-dotenv
+langchain-core
+termcolor
+typing-extensions
+requests
+uvicorn
+fastapi
+langchain-google-genai
